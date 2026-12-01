@@ -16,3 +16,12 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# wntrans 运行产物（术语库、译文、检索明细）——可用 glossary export 导出 JSON 归档
+*.db
+*.db-wal
+*.db-shm
+examples/state/
+examples/output/
+output/
+/tmp/

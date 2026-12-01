@@ -1,0 +1,7 @@
+# wntrans 核心流水线只使用 Python 标准库（sqlite3 / urllib / argparse / ...），
+# Python >= 3.10 即可运行，无需 pip 安装任何依赖。
+#
+# 可选：如果你想在自定义 Mock/预处理里使用更准的中文分词或拼音，可自行安装：
+# pypinyin>=0.50
+# jieba>=0.42
+# 核心代码不 import 它们，缺失也不影响流水线与测试。
